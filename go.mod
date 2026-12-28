@@ -3,7 +3,7 @@ module github.com/ory/ladon
 go 1.25
 
 require (
-	github.com/dlclark/regexp2/v2 v2.15.1
+	github.com/dlclark/regexp2/v2 v2.16.2
 	github.com/golang/mock v1.6.0
 	github.com/hashicorp/golang-lru v0.5.0
 	github.com/ory/pagination v0.0.1
